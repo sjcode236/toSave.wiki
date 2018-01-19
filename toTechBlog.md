@@ -12,3 +12,6 @@ http://www.binarytides.com/linux-ss-command/
 1. List all connections
 The simplest command is to list out all connections.
 $ ss | less
+
+pivotal  cloud  foundry
+https://fabianlee.org/2017/11/13/cloudfoundry-pcf-dev-for-local-development-on-ubuntu/
