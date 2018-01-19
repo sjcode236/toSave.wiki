@@ -8,9 +8,9 @@ https://www.benzinga.com/topic/softbank
 buying properties with phone call   
 Jake wells , 480  771  2024
 
-flipper and   brokerage 
+flipper and   brokerage   
 Lauren Rosin
-480 734-7064
+480 734-7064  
 7077 E Marilyn Rd
 Bldg 4, Ste 130
 Scottsdale, AZ 85254
