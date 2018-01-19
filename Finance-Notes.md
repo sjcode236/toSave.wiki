@@ -5,7 +5,7 @@ https://www.benzinga.com/topic/masayoshi-son
 https://www.benzinga.com/topic/softbank
 
 
-buying properties with phone call 
+buying properties with phone call   
 Jake wells , 480  771  2024
 
 flipper and   brokerage 
@@ -15,7 +15,7 @@ Lauren Rosin
 Bldg 4, Ste 130
 Scottsdale, AZ 85254
 
-https://usaprivatemoney.com/loan-options/
+https://usaprivatemoney.com/loan-options/  
 USA Private Money 4135 S. Power Road,
 Suit 115 Mesa AZ 85212,
 United States
