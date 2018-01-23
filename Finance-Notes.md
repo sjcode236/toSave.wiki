@@ -8,6 +8,9 @@ https://www.benzinga.com/markets/commodities
 https://www.benzinga.com/author/webwire
 
 
+https://seekingalpha.com/author/bhavneesh-sharma/articles#regular_articles
+
+
 
 buying properties with phone call   
 Jake wells , 480  771  2024
