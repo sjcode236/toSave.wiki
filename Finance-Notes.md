@@ -10,6 +10,8 @@ https://www.benzinga.com/author/webwire
 
 https://seekingalpha.com/author/bhavneesh-sharma/articles#regular_articles
 
+https://coinmarketcap.com/
+
 
 
 buying properties with phone call   
