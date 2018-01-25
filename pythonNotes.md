@@ -3,7 +3,6 @@
 
 http://linux.macrofinances.com/index.php/2016/02/12/python-django/
 
-
 http://scikit-learn.org/stable/tutorial/basic/tutorial.html
 Scikit-learn requires:
 Python (>= 2.7 or >= 3.3),
@@ -12,9 +11,14 @@ SciPy (>= 0.13.3).
 If you already have a working installation of numpy and scipy, the easiest way to install scikit-learn is using pip
 pip isntall NumPy    
 pip install SciPy    
+pip install --upgrade pip
+pip install TensorFlow 
+
+
+
 
 pip install -U scikit-learn   
-  pip install -U sklearn
+  pip install -U sklearn  
   pip uninstall scikit-learn
 
 export PATH=$SPARK_HOME/bin:$PATH
