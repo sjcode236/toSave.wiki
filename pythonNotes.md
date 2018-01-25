@@ -13,7 +13,9 @@ If you already have a working installation of numpy and scipy, the easiest way t
 pip isntall NumPy    
 pip install SciPy    
 
-pip install -U scikit-learnor  pip install -U sklearn
+pip install -U scikit-learn   
+  pip install -U sklearn
+  pip uninstall scikit-learn
 
 export PATH=$SPARK_HOME/bin:$PATH
 Source the changed .bashrc file by the command
