@@ -10,8 +10,15 @@ Python (>= 2.7 or >= 3.3),
 NumPy (>= 1.8.2),
 SciPy (>= 0.13.3).
 If you already have a working installation of numpy and scipy, the easiest way to install scikit-learn is using pip
+pip isntall NumPy
+pip install SciPy
+
 pip install -U scikit-learnor  pip install -U sklearn
 
+export PATH=$SPARK_HOME/bin:$PATH
+Source the changed .bashrc file by the command
+source  ~/.bashrc
+We have successfully configured spark in standalone mode. To check let’s launch the Spark Shell by the following command:
 
 SPARK install  notes
 wget http://mirror.fibergrid.in/apache/spark/spark-1.6.1/spark-1.6.1-bin-hadoop2.4.tgz  (or download from apache spark web)
