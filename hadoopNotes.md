@@ -1,4 +1,6 @@
 
+
+https://www.youtube.com/watch?v=pa5cuH5iDBw   
 **Easily Setup Multi-Node Hadoop Cluster in YARN Mode on CentOS/Ubuntu**   
 https://medium.com/@yogeshdarji99/installing-multinode-hadoop-cluster-in-yarn-mode-86741c3df45b
 
