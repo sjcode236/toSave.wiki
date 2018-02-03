@@ -7,6 +7,13 @@ https://www.benzinga.com/economics
 https://www.benzinga.com/markets/commodities
 https://www.benzinga.com/author/webwire
 
+google serach      
+BofAML Bull & Bear Indicator    
+Global FMS Cash Rule
+Global FMS Macro Indicator
+Global Breadth Rule
+Global Flow Trading Rule
+EM Flow Trading Rule
 
 https://seekingalpha.com/author/bhavneesh-sharma/articles#regular_articles
 
