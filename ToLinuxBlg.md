@@ -23,6 +23,10 @@ egs:-
  free -m  && sync && echo 3 > /proc/sys/vm/drop_caches && free -m
 echo 3 | sudo tee /proc/sys/vm/drop_caches
 
+# free -m
+              total        used        free      shared  buff/cache   available
+Mem:          15791       10619        4383          88         788        4746
+Swap:          4095        2917        1178
 
 sobyjoseph / Rajaraj123  (soby.joseph@wellsfargo.com)	
  https://access.redhat.com
