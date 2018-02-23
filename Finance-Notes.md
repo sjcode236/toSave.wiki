@@ -1,6 +1,10 @@
 
 Notes to add to blog
 
+https://marketrealist.com/
+
+https://www.integrity-research.com/
+
 https://www.fidelity.com/news/us-economy  
 https://www.fidelity.com/news/us-markets
 https://www.fidelity.com/news/overview
