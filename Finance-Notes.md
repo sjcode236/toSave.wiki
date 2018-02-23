@@ -1,5 +1,5 @@
 
-Notes to add to blog
+Notes to add to finance blog
 
 https://www.fidelity.com/news/us-economy  
 https://www.fidelity.com/news/us-markets
