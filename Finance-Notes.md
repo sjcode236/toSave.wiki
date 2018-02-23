@@ -1,11 +1,31 @@
 
 Notes to add to blog
 
+https://www.fidelity.com/news/us-economy  
+https://www.fidelity.com/news/us-markets
+https://www.fidelity.com/news/overview
+https://www.fidelity.com/news/international
+
+
 https://www.benzinga.com/topic/masayoshi-son    
 https://www.benzinga.com/topic/softbank
 https://www.benzinga.com/economics
 https://www.benzinga.com/markets/commodities
 https://www.benzinga.com/author/webwire
+
+https://us.etrade.com/knowledge/investing-ideas
+
+google serach      
+BofAML Bull & Bear Indicator    
+Global FMS Cash Rule
+Global FMS Macro Indicator
+Global Breadth Rule
+Global Flow Trading Rule
+EM Flow Trading Rule
+
+https://seekingalpha.com/author/bhavneesh-sharma/articles#regular_articles
+
+https://coinmarketcap.com/
 
 
 
