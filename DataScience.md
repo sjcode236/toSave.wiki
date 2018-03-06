@@ -6,3 +6,7 @@ https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-0002-i
 
 **Lecture 1 | Machine Learning (Stanford)**  playlist
 https://www.youtube.com/watch?v=UzxYlbK2c7E&list=PL77F08DCD8CE6C62E
+
+**DataMining**
+https://www.youtube.com/playlist?list=PLqQFMp0NXcEJL6ABk3ueeP--8S8zuc4ru
+
