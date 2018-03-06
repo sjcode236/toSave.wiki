@@ -10,3 +10,6 @@ https://www.youtube.com/watch?v=UzxYlbK2c7E&list=PL77F08DCD8CE6C62E
 **DataMining**   
 https://www.youtube.com/playlist?list=PLqQFMp0NXcEJL6ABk3ueeP--8S8zuc4ru
 
+**Introduction to Data Mining**
+https://www.youtube.com/playlist?list=PL8eNk_zTBST-gN6Y5E-5FZdARXjglYpyT  
+
