@@ -14,3 +14,9 @@ https://www.stocktrader.com/analysis/
 
 http://etfdb.com/etfdb-category/inverse-bonds/
 
+
+
+high rate CD 
+https://www.synchronybank.com/banking/cd/?sitecode=CB_PR_H_YA_CD_12CDE
+
+
