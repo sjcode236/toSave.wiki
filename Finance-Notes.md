@@ -9,6 +9,8 @@ https://www.thestreet.com/r/ratings/upgradesanddowngrades/
 https://m.briefing.com/Investor/Calendars/Upgrades-Downgrades/Upgrades/2017/09/08  
 https://m.briefing.com/Investor/Calendars/Upgrades-Downgrades/Upgrades/2017/06/08    
 https://m.briefing.com/Investor/Calendars/Upgrades-Downgrades/Upgrades/2018/03/08   
+https://m.briefing.com/investor/calendars/Upgrades-Downgrades/  
+https://m.briefing.com/Investor/Calendars/Upgrades-Downgrades/Initiated/2018/03/08    
 
 
 
