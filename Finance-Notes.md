@@ -2,18 +2,28 @@
 Notes to add to finance blog
 
 
-https://www.benzinga.com/calendar/ratings
-https://www.benzinga.com/topic/ubs
+https://www.marketwatch.com/tools/stockresearch/updown  
+https://www.marketwatch.com/investing/research-tools   
+https://www.thestreet.com/r/ratings/upgradesanddowngrades/  
 
-https://www.stocktrader.com/blog/
-https://www.stocktrader.com/etfs/
-https://www.stocktrader.com/inverse-short-etfs-bearish-etf-funds/
-https://www.stocktrader.com/learn-stock-trading/
-https://www.stocktrader.com/free-education/
-https://www.stocktrader.com/analysis/
+https://m.briefing.com/Investor/Calendars/Upgrades-Downgrades/Upgrades/2017/09/08  
+https://m.briefing.com/Investor/Calendars/Upgrades-Downgrades/Upgrades/2017/06/08    
+https://m.briefing.com/Investor/Calendars/Upgrades-Downgrades/Upgrades/2018/03/08   
 
 
-http://etfdb.com/etfdb-category/inverse-bonds/
+
+https://www.benzinga.com/calendar/ratings  
+https://www.benzinga.com/topic/ubs  
+
+https://www.stocktrader.com/blog/  
+https://www.stocktrader.com/etfs/  
+https://www.stocktrader.com/inverse-short-etfs-bearish-etf-funds/  
+https://www.stocktrader.com/learn-stock-trading/  
+https://www.stocktrader.com/free-education/  
+https://www.stocktrader.com/analysis/  
+
+
+http://etfdb.com/etfdb-category/inverse-bonds/  
 
 
 
