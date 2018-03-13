@@ -1,7 +1,7 @@
 
 Notes to add to finance blog
 
-
+Micron Technology (MU), 
 
 https://www.cnbc.com/earnings-calendar/
 
