@@ -40,7 +40,7 @@ high rate CD
 https://www.synchronybank.com/banking/cd/?sitecode=CB_PR_H_YA_CD_12CDE   
 
 
-Markets at a Glance
+Markets at a Glance  
 http://markets.wsj.com/usoverview?mod=mdc_topnav_2_3022   
 COMMODITIES & FUTURES OVERVIEW    
 http://www.wsj.com/mdc/public/page/mdc_commodities.html   
