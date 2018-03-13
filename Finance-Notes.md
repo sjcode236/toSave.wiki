@@ -16,13 +16,7 @@ https://m.briefing.com/investor/calendars/Upgrades-Downgrades/
 https://m.briefing.com/Investor/Calendars/Upgrades-Downgrades/Initiated/2018/03/08    
 
 
-https://www.benzinga.com/analyst-ratings/upgrades   
-https://www.benzinga.com/analyst-ratings/price-target   
-https://www.benzinga.com/analyst-ratings/initiation   
-https://www.benzinga.com/analyst-ratings/initiation?page=2     
-https://www.benzinga.com/calendar/ratings    
-https://www.benzinga.com/calendar/economics        
-https://www.benzinga.com/topic/ubs       
+ 
  
 https://www.stocktrader.com/blog/    
 https://www.stocktrader.com/etfs/   
