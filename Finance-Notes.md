@@ -13,6 +13,13 @@ https://www.marketwatch.com/game
 http://www.equbotetf.com/
 
 
+https://olui2.fs.ml.com/gedp/research/investing-insights.aspx
+https://olui2.fs.ml.com/RIResearchReportsUI/Overview.aspx
+https://olui2.fs.ml.com/SVE/CSE/Common/Pages/ArticleViewer.aspx?content_id=morningmeetingnotes20180314
+https://olui2.fs.ml.com/GEDP/merrill-edge-guided-investing.aspx
+https://olui2.fs.ml.com/MDETFsProductCenterUI/ETFsSelectList.aspx
+https://olui2.fs.ml.com/MDStocksProductCenterUI/SPRatingChanges.aspx
+https://olui2.fs.ml.com/MDStocksProductCenterUI/PriceObjectiveChanges.aspx
 
     
 
