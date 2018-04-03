@@ -14,7 +14,10 @@ https://www.marketwatch.com/game
 
 http://www.equbotetf.com/
 
-
+BofAML Research US1 Stock List Updates ; 12 Month Price Objective Changes;Ratings Changes   
+https://olui2.fs.ml.com/RIResearchReportsUI/AnalystOpinions.aspx   
+Download Current BofAML US1 Stock List   
+https://olui2.fs.ml.com/MDWSODUtility/PdfLoader.aspx?src=%2fnet%2fUtil%2fGetPdfFile%3fdockey%3d6208-11857111-1     
 https://olui2.fs.ml.com/gedp/research/investing-insights.aspx
 https://olui2.fs.ml.com/RIResearchReportsUI/Overview.aspx
 https://olui2.fs.ml.com/SVE/CSE/Common/Pages/ArticleViewer.aspx?content_id=morningmeetingnotes20180314
