@@ -19,6 +19,7 @@ https://olui2.fs.ml.com/RIResearchReportsUI/AnalystOpinions.aspx
 Download Current BofAML US1 Stock List   
 https://olui2.fs.ml.com/MDWSODUtility/PdfLoader.aspx?src=%2fnet%2fUtil%2fGetPdfFile%3fdockey%3d6208-11857111-1 
 https://olui2.fs.ml.com/MDStocksProductCenterUI/US1ListChanges.aspx 
+https://www.motifinvesting.com/motifs/merrill-lynch-us1-F2uyqy39   
        
 https://olui2.fs.ml.com/gedp/research/investing-insights.aspx
 https://olui2.fs.ml.com/RIResearchReportsUI/Overview.aspx
