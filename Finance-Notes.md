@@ -1,5 +1,7 @@
 
-Notes to add to finance blog
+https://www.bloomberg.com/gadfly/
+
+
 
  
 https://us.etrade.com/knowledge/markets-news/analyst-research
